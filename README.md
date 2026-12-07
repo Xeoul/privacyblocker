@@ -17,7 +17,7 @@
 
 ## Private by design
 
-| | |
+| | How |
 |---|---|
 | 🔒 **No server, no account** | Everything runs in your browser. What you enter is encrypted with your passphrase (PBKDF2-SHA256, 600k iterations, then AES-256-GCM) and stored only in that browser. |
 | 🚫 **Can't send data anywhere** | The page's Content Security Policy sets `connect-src 'none'`, so the app itself cannot make network requests. The only data that leaves is what you paste into a broker's form or send in an email. |
